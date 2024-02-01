@@ -79,7 +79,7 @@ public class NetworkInterfaceManager {
         // - snapLen: 65536 байт (макс. размер пакета)
         // - promiscuous: true (режим прослушивания всех пакетов)
         // - timeout: 10 мс (время ожидания пакета)
-        PcapHandle handle = nif.openLive(65536, PromiscuousMode.PROMISCUOUS, 10);
+        PcapHandle handle = nif.openLive(65536, PcapNetworkInterface.PromiscuousMode.PROMISCUOUS, 10);
 
         System.out.println("Интерфейс открыт успешно!");
         return handle;

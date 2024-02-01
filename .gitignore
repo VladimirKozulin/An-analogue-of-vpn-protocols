@@ -37,3 +37,7 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+
+### Бибилотека pcap4j ###
+/pcap4j/
